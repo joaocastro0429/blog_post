@@ -1,24 +1,26 @@
-# README
+# **Documentação do Projeto - Blog em Ruby on Rails**
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+## **Visão Geral**
 
-Things you may want to cover:
+Este projeto é um blog simples desenvolvido com Ruby on Rails. Ele permite que os usuários criem, editem, visualizem e excluam posts. O sistema oferece uma interface simples para a gestão de conteúdos, incluindo um layout básico com Bootstrap para estilização.
 
-* Ruby version
+### **Funcionalidades**
+- **Listagem de posts**: Exibe uma lista de posts com informações básicas (ID, título e descrição).
+- **Visualização de post**: Permite visualizar os detalhes de um post específico.
+- **Criação de post**: Um formulário para criação de novos posts com título e descrição.
+- **Edição de post**: Permite editar um post existente.
+- **Exclusão de post**: Exclui um post da lista.
 
-* System dependencies
+---
 
-* Configuration
+## **Como Clonar e Rodar o Projeto Localmente**
 
-* Database creation
+### **Passo 1: Clonar o Repositório**
 
-* Database initialization
+Primeiro, você precisa clonar o repositório para sua máquina local. Abra o terminal e execute o comando abaixo:
 
-* How to run the test suite
+```bash
+git clone https://github.com/SEU_USUARIO/rails_blog.git
 
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
 
 * ...
