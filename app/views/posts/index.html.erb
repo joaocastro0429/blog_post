@@ -1,0 +1,31 @@
+<h1>Listagem de posts</h1>
+
+<%= link_to "Novo Post", new_post_path, class: "btn btn-primary mb-3" %>
+
+<table class="table">
+  <thead>
+    <tr>
+      <th scope="col">ID</th>
+      <th scope="col">Titulo</th>
+      <th scope="col">Descrição</th>
+      <th scope="col">Ações</th> <!-- Column for action buttons -->
+    </tr>
+  </thead>
+  <tbody>
+    <% @posts.each do |post| %>
+      <tr>
+        <td><%= post.id %></td>
+        <td><%= post.title %></td>
+        <td><%= post.description %></td>
+        <td>
+          <!-- Using d-flex to align buttons horizontally and mr-2 to add space between them -->
+          <div class="d-flex">
+            <%= link_to "Visualizar", post_path(post), class: "btn btn-info btn-sm mr-2" %>
+            <%= link_to "Editar", edit_post_path(post), class: "btn btn-warning btn-sm mr-2" %>
+            <%= button_to "Excluir", post_path(post), method: :delete, data: { confirm: "Tem certeza que deseja excluir este post?" }, class: "btn btn-danger btn-sm" %>
+          </div>
+        </td>
+      </tr>
+    <% end %>
+  </tbody>
+</table>
